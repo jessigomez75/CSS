@@ -14,5 +14,113 @@ IMPORTANTE: El conjunto de estos tres elementos se conoce como regla de CSS.
  */
   
  body {
-     background-color:brown
+     background-color:rgb(43, 1, 32)
  }
+
+
+/*
+
+   1. Basicos 
+
+   Selector Universal: Selecciona todos los elementos del html. Se utiliza un *, y generalmente se usa para hacer un resset de los estilos por default 
+
+   Selector de Elemento: Selecciona un tipo de elemento de HTML simplemente con su nombre 
+
+*/
+  
+
+
+   *{ 
+   /*  border: 2px solid rgb(107, 0, 86) */
+   }
+
+   h1{
+     color : rgb(255, 9, 140);
+   }
+
+   li {
+    color: rgb(237, 7, 160);
+    }
+
+ /* 
+ 2. Selectores de clase y Id 
+ Selecciona los elementos de html que tienen definida una clase o un id en sus atributos. 
+ 
+ clase 👉 Se usa la notacion de un punto: .nombre-clase 
+ Id 👉 Se usa la notacion de numeral: #nombreiId  
+
+*/
+
+.Miuxjennie {
+    background-color: rgb(156, 0, 83);
+}
+ 
+#Lenaxlisa {
+    color: rgb(255, 64, 144);
+    font-size: 48px;
+}
+
+.frase {
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+}
+
+#Creep {
+    background-color: rgb(202, 32, 165);
+}
+
+/* 
+Selectores combinados 
+- Decendientes. Selecciona elementos dentro de otros elementos 
+Selector selector-interno {
+...
+}
+*/
+
+section h2 {
+    color: rgb(255, 165, 191);
+}
+
+body .galeria{
+    color: rgb(136, 136, 136);
+}
+
+.galeria .mounstros {
+    background-color: rgb(24, 0, 0);
+}
+
+/*
+-Hijos directos. Selecciona los elementos que son hijos directos de un elemento padre. 
+
+selector > selector-hijo {
+...
+}
+*/
+
+.mounstros > li {
+    border: 1 px dashed rgb(137, 1, 174);
+    text-align: center; 
+ }
+
+ /*
+elemento adyacente selecciona el primer elemento 
+elemento + elmentoadyacente 
+
+*/
+
+.primero + li {
+    font-size: 2rem;
+    color: rgb(57, 55, 56);
+}
+
+/*
+hermanos general. seleccion todos los hermanos de un elemento 
+elemento ~ elemento-hermano {
+
+}
+*/
+
+.primero ~ li {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    text-decoration:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif 
+}
