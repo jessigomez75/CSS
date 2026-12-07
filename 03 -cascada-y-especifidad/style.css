@@ -15,14 +15,14 @@ Si un selector se repide a lo largo del codigo, va a aplicar la ultima regla esc
 */
 
 .titlte {
-    color: rgb(255, 0, 0);
+    color: rgb(5, 1, 9);
 }
 h1 {
-    color: rgb(60, 2, 2); !important ; 
+    color: rgb(255, 0, 0); !important ; 
     font-size:15 px;
 }
 h1 {
-    color: rgb(185, 5, 53);
+    color: rgb(10, 6, 132);
 }
 
 /*
@@ -40,5 +40,5 @@ estilos en linea: 1000
 */
 
 .title {
-    color: rgb(255, 255, 255);
+    color: rgb(61, 1, 42);
 }
